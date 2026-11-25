@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "my-hms-home": {
+      "type": "http",
+      "url": "https://api.homemaintenancesolution.com/mcp"
+    }
+  }
+}

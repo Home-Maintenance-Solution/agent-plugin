@@ -1,0 +1,15 @@
+{
+  "name": "my-hms-home",
+  "description": "Plugins that connect your AI agent to My HMS Home.",
+  "owner": {
+    "name": "Home Maintenance Solution",
+    "url": "https://myhmshome.com"
+  },
+  "plugins": [
+    {
+      "name": "my-hms-home",
+      "source": "./plugins/my-hms-home",
+      "description": "Work in My HMS Home as you, with the same tools as the assistant in the app."
+    }
+  ]
+}

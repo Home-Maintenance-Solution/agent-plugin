@@ -1,0 +1,12 @@
+{
+  "name": "my-hms-home",
+  "interface": { "displayName": "My HMS Home" },
+  "plugins": [
+    {
+      "name": "my-hms-home",
+      "source": { "source": "local", "path": "./plugins/my-hms-home" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}
