@@ -2,7 +2,7 @@
   "mcpServers": {
     "my-hms-home": {
       "type": "http",
-      "url": "https://api.homemaintenancesolution.com/mcp"
+      "url": "https://api.myhmshome.com/mcp"
     }
   }
 }
